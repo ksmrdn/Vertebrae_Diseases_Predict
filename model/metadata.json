@@ -1,0 +1,80 @@
+{
+  "model": "SVM",
+  "params": {
+    "C": 10,
+    "class_weight": null,
+    "kernel": "linear"
+  },
+  "normal_threshold": 0.638317,
+  "decision_rule": "Normal only if P(Normal) >= normal_threshold, else the more likely disease",
+  "sick_recall_target": 0.95,
+  "features": [
+    "pelvic_tilt",
+    "lumbar_lordosis_angle",
+    "sacral_slope",
+    "pelvic_radius",
+    "degree_spondylolisthesis"
+  ],
+  "classes": [
+    "Hernia",
+    "Normal",
+    "Spondylolisthesis"
+  ],
+  "trained_on_rows": 310,
+  "sklearn": "1.6.1",
+  "python": "3.12.13",
+  "date": "2026-12-08",
+  "cv_estimate_threshold": {
+    "sick_recall": {
+      "mean": 0.9448,
+      "std": 0.0392,
+      "se": 0.0055
+    },
+    "missed_disease_rate": {
+      "mean": 0.0552,
+      "std": 0.0392,
+      "se": 0.0055
+    },
+    "false_alarm_rate": {
+      "mean": 0.32,
+      "std": 0.0931,
+      "se": 0.0132
+    },
+    "macro_f1": {
+      "mean": 0.8152,
+      "std": 0.0467,
+      "se": 0.0066
+    },
+    "accuracy": {
+      "mean": 0.8484,
+      "std": 0.0384,
+      "se": 0.0054
+    }
+  },
+  "input_range_seen_in_training": {
+    "pelvic_incidence": [
+      26.14,
+      129.84
+    ],
+    "pelvic_tilt": [
+      -6.56,
+      49.44
+    ],
+    "lumbar_lordosis_angle": [
+      14.0,
+      125.75
+    ],
+    "sacral_slope": [
+      13.36,
+      121.43
+    ],
+    "pelvic_radius": [
+      70.08,
+      163.08
+    ],
+    "degree_spondylolisthesis": [
+      -11.06,
+      418.55
+    ]
+  }
+}

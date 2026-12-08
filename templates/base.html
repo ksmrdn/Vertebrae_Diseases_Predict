@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Vertebral Column Check{% endblock %}</title>
+    <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
+    <style>
+        .topbar { background: #00D0FF; text-align: center; padding: 8px; }
+        .topbar a { color: #fff; font-size: 1.25rem; text-decoration: none; }
+        .note { font-size: .9rem; color: #555; }
+        .bar { height: 22px; background: #e9ecef; border-radius: 4px; overflow: hidden; }
+        .bar > div { height: 100%; }
+        .carousel img { object-fit: contain; max-height: 420px; background: #fff; }
+    </style>
+</head>
+<body>
+<nav class="topbar"><a href="/">Vertebral Column Check</a></nav>
+<div class="container my-4">
+    {% block content %}{% endblock %}
+    <hr class="mt-5">
+    <p class="note">
+        Educational project, not a medical device. The model was trained on 310 patients from one
+        orthopaedic centre (UCI "Vertebral Column" data) and has not been validated clinically.
+        A result here is not a diagnosis: it supports, and does not replace, clinical judgement.
+    </p>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="/bootstrap/js/bootstrap.bundle.min.js"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>
